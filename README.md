@@ -11,6 +11,7 @@ Helpers for creating Content Security Policy (CSP) headers.
 - Build with TypeScript
 - Merging multiple CSP configurations
 - Providing preset CSP configurations for:
+  - AWS WAF
   - Datadog
   - Google Ads
   - Google Analytics 4

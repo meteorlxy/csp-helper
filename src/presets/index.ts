@@ -1,3 +1,4 @@
+export * from './aws-waf';
 export * from './datadog';
 export * from './google-ads';
 export * from './google-analytics-4';
