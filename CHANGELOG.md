@@ -1,3 +1,9 @@
+# [0.17.0](https://github.com/meteorlxy/csp-helper/compare/v0.16.0...v0.17.0) (2026-12-29)
+
+### Features
+
+- add aws waf preset ([3661a39](https://github.com/meteorlxy/csp-helper/commit/3661a39b4f4dc0d918d5aab05ca3386362117608))
+
 # [0.16.0](https://github.com/meteorlxy/csp-helper/compare/v0.15.0...v0.16.0) (2026-09-14)
 
 ### Features
